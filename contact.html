@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên hệ - Ẩm Thực Sài Gòn</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #fffafa;
+        }
+
+        .page-title {
+            color: #dc3545;
+            text-align: center;
+            font-weight: bold;
+            margin: 40px 0 15px;
+        }
+
+        .contact-box {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+            height: 100%;
+        }
+
+        .contact-box h3 {
+            color: #dc3545;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+
+        .contact-info {
+            background: #fff0f0;
+            padding: 18px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .contact-info h5 {
+            color: #dc3545;
+            font-weight: bold;
+        }
+
+        .form-control {
+            padding: 12px;
+            margin-bottom: 15px;
+        }
+
+        .form-control:focus {
+            border-color: #dc3545;
+            box-shadow: 0 0 5px rgba(220,53,69,0.2);
+        }
+
+        .btn-send {
+            background: #dc3545;
+            color: white;
+            padding: 10px 25px;
+            border: none;
+        }
+
+        .btn-send:hover {
+            background: #bb2d3b;
+            color: white;
+        }
+
+        .footer {
+            background: #292929;
+            color: white;
+            padding: 35px 0;
+            margin-top: 60px;
+        }
+
+        .footer h5 {
+            color: #ff829b;
+            margin-bottom: 15px;
+        }
+
+        .footer p, .footer a {
+            color: #ccc;
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="container header-content">
+        <img src="image/logo.jpg" width="100%" alt="Logo">
+        <div class="header-text">
+            <h1>ẨM THỰC SÀI GÒN</h1>
+            <p>Khám phá hương vị đặc sắc của Thành phố Hồ Chí Minh</p>
+        </div>
+    </div>
+</header>
+
+<!-- MENU -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-danger sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="index.html">
+            SAIGON FOOD
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Trang chủ</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html#sanpham">Món ăn</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">Giới thiệu</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="contact.html">Liên hệ</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- CONTACT -->
+<div class="container">
+
+    <h2 class="page-title">LIÊN HỆ VỚI CHÚNG TÔI</h2>
+
+    <p class="text-center text-secondary mb-4">
+        Chúng tôi luôn sẵn sàng lắng nghe ý kiến của bạn!
+    </p>
+
+    <div class="row g-4">
+
+        <!-- THÔNG TIN -->
+        <div class="col-md-5">
+
+            <div class="contact-box">
+
+                <h3>THÔNG TIN LIÊN HỆ</h3>
+
+                <div class="contact-info">
+                    <h5>Địa chỉ</h5>
+                    <p class="mb-0">Thành phố Hồ Chí Minh</p>
+                </div>
+
+                <div class="contact-info">
+                    <h5>Email</h5>
+                    <p class="mb-0">amthucsaigon@gmail.com</p>
+                </div>
+
+                <div class="contact-info">
+                    <h5>Điện thoại</h5>
+                    <p class="mb-0">0123 456 789</p>
+                </div>
+
+                <div class="contact-info">
+                    <h5>Website</h5>
+                    <p class="mb-0">Ẩm Thực Sài Gòn</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- FORM LIÊN HỆ -->
+        <div class="col-md-7">
+
+            <div class="contact-box">
+
+                <h3>GỬI TIN NHẮN</h3>
+
+                <form id="contactForm">
+
+                    <label class="form-label">Họ và tên</label>
+
+                    <input type="text" class="form-control"
+                        placeholder="Nhập họ và tên" required>
+
+                    <label class="form-label">Email</label>
+
+                    <input type="email" class="form-control"
+                        placeholder="Nhập email của bạn" required>
+
+                    <label class="form-label">Số điện thoại</label>
+
+                    <input type="tel" class="form-control"
+                        placeholder="Nhập số điện thoại">
+
+                    <label class="form-label">Tiêu đề</label>
+
+                    <input type="text" class="form-control"
+                        placeholder="Nhập tiêu đề" required>
+
+                    <label class="form-label">Nội dung</label>
+
+                    <textarea class="form-control" rows="5"
+                        placeholder="Nhập nội dung liên hệ..." required></textarea>
+
+                    <button type="submit" class="btn btn-send">
+                        Gửi liên hệ
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+
+        <div class="row">
+
+            <div class="col-md-3">
+                <h5>ẨM THỰC SÀI GÒN</h5>
+                <p>Khám phá và trải nghiệm những món ăn đặc sắc tại TP.HCM.</p>
+            </div>
+
+            <div class="col-md-3">
+                <h5>LIÊN KẾT</h5>
+                <p><a href="index.html">Trang chủ</a></p>
+                <p><a href="index.html#sanpham">Món ăn</a></p>
+                <p><a href="about.html">Giới thiệu</a></p>
+            </div>
+
+            <div class="col-md-3">
+                <h5>LIÊN HỆ</h5>
+                <p>Địa chỉ: TP. Hồ Chí Minh</p>
+                <p>Email: amthucsaigon@gmail.com</p>
+                <p>Điện thoại: 0123 456 789</p>
+            </div>
+
+            <div class="col-md-3">
+                <h5>THÔNG TIN HỌC SINH</h5>
+                <p>Họ tên: Võ Hoàng Lê Giang</p>
+                <p>Lớp: Web13B2</p>
+                <p>Ngành: Thiết kế và quản lý web</p>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <p class="text-center mb-0">
+            © 2026 Ẩm Thực Sài Gòn - Website học tập
+        </p>
+
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    document.getElementById("contactForm").addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        alert("Cảm ơn bạn đã gửi liên hệ!");
+
+        this.reset();
+    });
+</script>
+
+</body>
+</html>
